@@ -14,6 +14,9 @@ const { t } = useT(lang);
     <span>{t('footer.note', { year: new Date().getFullYear() })}</span>
     <a href="#top">{t('footer.top')}<Icon name="arrow-up" size={14} stroke="var(--red)" /></a>
   </div>
+  <div class="credit">
+    made with <span aria-label="love" role="img">❤️</span> by <a class="credit-link" href="https://wedesign.cc" target="_blank" rel="noopener">WeDesign</a>
+  </div>
 </footer>
 
 <style>
@@ -45,5 +48,18 @@ const { t } = useT(lang);
   }
   a:hover {
     color: var(--link);
+  }
+  .credit {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 var(--pad-x) 24px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .credit .credit-link {
+    display: inline;
+    min-height: 0;
+    font-weight: 600;
   }
 </style>
